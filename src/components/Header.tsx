@@ -86,13 +86,13 @@ export default function Header({
         ? 'bg-[#0B0B0C]/90 border-zinc-800 text-white' 
         : 'bg-white/90 border-gray-100 text-[#1A1A1A]'
     }`} id="main-header">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 min-h-20 py-3 flex flex-wrap gap-y-2 items-center justify-between">
         
         {/* BRAND LOGO & LANGUAGES */}
         <div className="flex items-center space-x-6">
           <div className="flex items-center space-x-3 cursor-pointer group" onClick={() => setIsSellerMode(false)}>
             <span className="text-2xl font-display font-extrabold tracking-tight transition-opacity group-hover:opacity-90">{t.brand}</span>
-            <span className={`text-[9px] uppercase tracking-[0.2em] font-mono font-medium border px-2 py-0.5 rounded-sm ${
+            <span className={`hidden md:inline text-[9px] uppercase tracking-[0.2em] font-mono font-medium border px-2 py-0.5 rounded-sm ${
               darkMode ? 'bg-zinc-900 border-zinc-800 text-zinc-400' : 'bg-gray-50 border-gray-200 text-gray-500'
             }`}>
               {t.tagline}
@@ -121,7 +121,7 @@ export default function Header({
         </div>
 
         {/* CONTROLS */}
-        <div className="flex items-center space-x-3 sm:space-x-5">
+        <div className="flex flex-wrap items-center gap-2 sm:gap-5">
           {/* Intro Exhibition Toggle Button */}
           {onToggleIntro && (
             <button
@@ -477,7 +477,7 @@ export default function Header({
           ) : (
             <button
               onClick={onLogin}
-              className="px-5 py-2 text-[10px] uppercase tracking-widest font-bold bg-black text-white hover:opacity-85 transition-opacity"
+              className="px-3 sm:px-5 py-2 text-[10px] uppercase tracking-widest font-bold bg-black text-white hover:opacity-85 transition-opacity"
               id="btn-login"
             >
               <span className="flex items-center gap-2">

@@ -251,8 +251,9 @@ export default function AuthScreen({ onAuthSuccess, lang, setLang }: AuthScreenP
               />
               <button
                 type="button"
+                aria-label={showPassword ? (lang === 'ms' ? 'Sembunyikan kata laluan' : 'Hide password') : (lang === 'ms' ? 'Tunjukkan kata laluan' : 'Show password')}
                 onClick={() => setShowPassword(!showPassword)}
-                className="absolute right-3 text-zinc-500 hover:text-white"
+                className="absolute right-0 grid h-11 w-11 place-items-center text-zinc-400 hover:text-white"
               >
                 {showPassword ? <EyeOff size={14} /> : <Eye size={14} />}
               </button>
