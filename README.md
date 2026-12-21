@@ -17,6 +17,23 @@ A photography marketplace prototype with buyer and seller views. Browse a listin
 
 </div>
 
+<!-- tour -->
+## Preview
+
+[![SoleHaven](./tour.png)](./sample.mp4)
+
+[Watch the sample video](./sample.mp4) · [Open the full preview](./tour.png)
+
+Local preview with external requests blocked. Remote media and account data may be absent.
+
+### How to use this project
+
+1. Configure the development services and use a test account.
+2. Browse the sample listings and open a product detail.
+3. Return to the catalogue and check navigation without completing a real payment.
+
+<!-- /tour -->
+
 ---
 
 ## Quick start
