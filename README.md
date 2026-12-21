@@ -1,10 +1,25 @@
+<div align="center">
+<a name="readme-top"></a>
+
+![SoleHaven](./cover.png)
+
+<img src="./logo.svg" width="60" height="60" alt="">
+
 # SoleHaven
 
 A photography marketplace prototype with buyer and seller views. Browse a listing, save it to a wishlist and compare the same inventory in the seller dashboard.
 
-**Vite · React · TypeScript · GSAP · Motion · Firebase**
+[Quick start](#quick-start)  ·  [Walkthrough](#walkthrough)  ·  [Source guide](#source-guide)  ·  [Production build](#production-build)
 
-## Run locally
+[Visit website](https://ilrksy-soleheaven-fullstack-liart.vercel.app) · [Portfolio](https://ilrksy.com/)
+
+<kbd>Vite</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>GSAP</kbd> <kbd>Motion</kbd> <kbd>Firebase</kbd>
+
+</div>
+
+---
+
+## Quick start
 
 Use Node.js 22 and npm from the repository root.
 
@@ -15,9 +30,13 @@ npm ci
 npm run dev
 ```
 
-Open the local URL printed in the terminal. Use sample listings and test accounts.
+Open the URL printed in the terminal.
 
-## Where to make changes
+## Walkthrough
+
+Use sample listings and test accounts.
+
+## Source guide
 
 | File | Responsibility |
 | :--- | :--- |
@@ -26,4 +45,8 @@ Open the local URL printed in the terminal. Use sample listings and test account
 | [`src/components/CartWishlistModal.tsx`](src/components/CartWishlistModal.tsx) | Cart and saved items |
 | [`src/components/SellerDashboard.tsx`](src/components/SellerDashboard.tsx) | Seller tools |
 
+## Production build
+
 Run `npm run build` to generate the production files in `dist/`.
+
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
